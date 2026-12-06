@@ -17,10 +17,10 @@ count:
   orgs: true
 
 look:
-  style: floating         # round LEDs with no grid, floating directly on the page
-  color: blue
+  style: floating
+  color: cyan
   animations: true
-  background: none        # transparent so it blends seamlessly with GitHub light & dark mode
+  background: 070c0d
   border: false
 
 cards:
