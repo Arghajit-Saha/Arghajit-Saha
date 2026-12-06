@@ -1,6 +1,7 @@
 user: Arghajit-Saha
 
 show:
+  - hero
   - about
   - summary
   - languages
@@ -8,9 +9,12 @@ show:
   - weekly
   - streaks
   - years
+  - showcase
   - projects
-  - repos
+  - stack
+  - benchmarks
   - contributions
+  - contact
 
 count:
   private: true
@@ -18,23 +22,32 @@ count:
 
 look:
   style: floating
-  color: cyan
+  color: aurora
   animations: true
   background: 070c0d
   border: false
 
 cards:
+  hero:
+    title: null
+    name: "*Arghajit Saha*"
+    subtitle: "CSE · NIT Durgapur"
+    roles:
+      - "Systems — *C++17*, POSIX Sockets & Pthreads"
+      - "Full-Stack — *React*, Next.js, Node & FastAPI"
+      - "Applied AI — *RAG*, LangChain & ChromaDB"
+      - "Algorithms — *1,000+* Problems Solved"
+    badge: "Arch Linux · Ghostty · Zsh"
   about:
     title: About
-    headline: "*Arghajit*"
+    headline: "*Build Fast*"
     lines:
-      - "CSE undergrad at *NIT Durgapur* building fast, reliable software."
-      - "*C++17* POSIX sockets & multithreading to *React*, Next.js & FastAPI."
-      - "Applied AI: *RAG pipelines*, LangChain, ChromaDB, Gemini & Ollama."
-      - "*1,000+* problems solved · *1st* RECap 9.0 · *3rd* RECode 31.0."
+      - "From low-level *C++17* networking to distributed web apps."
+      - "Designing retrieval-augmented *AI* pipelines & vector search."
+      - "Shipping reliable systems backed by strong fundamentals."
     facts:
-      "Ratings": "LC *2020* (Knight) · CC *1711* · CF *1422* · AC *1083*"
-      "Workflow": "Arch Linux · Ghostty · Zsh · Starship · CMake"
+      "University": "*NIT Durgapur* · Computer Science"
+      "Workflow": "Arch Linux · Ghostty · Zsh · Starship"
   summary:
     title: null
     ring: github
@@ -52,14 +65,42 @@ cards:
   years:
     title: Yearly activity
     count: 7
+  showcase:
+    title: Selected work
+    repos:
+      athena: "React · Node.js · Gemini | Career intelligence platform with automated scraping & LLM analysis"
+      rag-system: "FastAPI · LangChain · ChromaDB | Context-aware document intelligence & semantic retrieval"
+      task_bucket: "MongoDB · Express · React | Collaborative task workspace with REST API & JWT auth"
+      attendance-tracker: "TypeScript · Supabase | Real-time attendance analytics portal"
   projects:
     title: Active projects
     count: 6
     period: year
-  repos:
-    title: Top repos
-    count: 6
+  stack:
+    title: Tech stack
+    groups:
+      "Systems": "*C++17*, C, POSIX Sockets, Pthreads, CMake, *8085/8051 ASM*"
+      "Full-Stack": "*TypeScript*, React, Next.js, Node.js, FastAPI, Django"
+      "Data & AI": "*LangChain*, ChromaDB, Gemini API, Ollama, PostgreSQL, MongoDB"
+      "Environment": "*Arch Linux*, Ghostty, Zsh, Starship, Docker, Git"
+  benchmarks:
+    title: Benchmarks
+    headline: "*1,000+* solved · *1st* RECap 9.0 · *3rd* RECode 31.0"
+    ratings:
+      "LeetCode": "2020 · Knight"
+      "CodeChef": "1711 · 3-Star"
+      "Codeforces": "1422 · Specialist"
+      "AtCoder": "1083 · Green"
   contributions:
     title: Notable contributions
     count: 6
     open: true
+  contact:
+    title: Contact
+    items:
+      "Email": "arghajitsaha8@gmail.com"
+      "LinkedIn": "linkedin.com/in/arghajit"
+      "GitHub": "github.com/Arghajit-Saha"
+      "LeetCode": "leetcode.com/u/arghajitt"
+      "Codeforces": "codeforces.com/profile/Arghajit"
+      "CodeChef": "codechef.com/users/blest_lice_65"
