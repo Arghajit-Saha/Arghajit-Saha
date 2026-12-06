@@ -17,25 +17,24 @@ count:
   orgs: true
 
 look:
-  style: classic          # classic, oled, dotmatrix, or floating
-  color: blue             # github, amber, green, purple, cyan, red, blue, or cyber
+  style: floating         # round LEDs with no grid, floating directly on the page
+  color: blue
   animations: true
-  background: none        # or hex without #, e.g. 05080d for dark dotmatrix/oled panels
+  background: none        # transparent so it blends seamlessly with GitHub light & dark mode
   border: false
 
 cards:
   about:
     title: About
-    headline: "Hi, I'm *Arghajit Saha*"
+    headline: "*Arghajit*"
     lines:
       - "CSE undergrad at *NIT Durgapur* building fast, reliable software."
-      - "From *C++17* POSIX sockets & multithreading to full-stack web apps."
-      - "Applied AI with *RAG pipelines*, LangChain, ChromaDB & Gemini."
-      - "Solved *1,000+* algorithmic problems across competitive judges."
+      - "*C++17* POSIX sockets & multithreading to *React*, Next.js & FastAPI."
+      - "Applied AI: *RAG pipelines*, LangChain, ChromaDB, Gemini & Ollama."
+      - "*1,000+* problems solved · *1st* RECap 9.0 · *3rd* RECode 31.0."
     facts:
-      "Focus": "*Systems*, Full-Stack & *Applied AI*"
-      "Competitive": "LC *2020* (Knight) · CC *1711* · CF *1422* · AC *1083*"
-      "Environment": "Arch Linux · Ghostty · Zsh · Starship"
+      "Ratings": "LC *2020* (Knight) · CC *1711* · CF *1422* · AC *1083*"
+      "Workflow": "Arch Linux · Ghostty · Zsh · Starship · CMake"
   summary:
     title: null
     ring: github
