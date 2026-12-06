@@ -1,0 +1,14 @@
+# README cards' schedule, see https://github.com/Arghajit-Saha/github-cool-readme
+name: Schedule README cards
+
+on:
+  schedule:
+    - cron: '17 */2 * * *'   # every 2 hours
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    uses: ./.github/workflows/cool-readme.yml
+    secrets: inherit

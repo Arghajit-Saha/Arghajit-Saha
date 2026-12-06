@@ -1,0 +1,66 @@
+user: Arghajit-Saha
+
+show:
+  - about
+  - summary
+  - languages
+  - activity
+  - weekly
+  - streaks
+  - years
+  - projects
+  - repos
+  - contributions
+
+count:
+  private: true
+  orgs: true
+
+look:
+  style: classic          # classic, oled, dotmatrix, or floating
+  color: blue             # github, amber, green, purple, cyan, red, blue, or cyber
+  animations: true
+  background: none        # or hex without #, e.g. 05080d for dark dotmatrix/oled panels
+  border: false
+
+cards:
+  about:
+    title: About
+    headline: "Hi, I'm *Arghajit Saha*"
+    lines:
+      - "CSE undergrad at *NIT Durgapur* building fast, reliable software."
+      - "From *C++17* POSIX sockets & multithreading to full-stack web apps."
+      - "Applied AI with *RAG pipelines*, LangChain, ChromaDB & Gemini."
+      - "Solved *1,000+* algorithmic problems across competitive judges."
+    facts:
+      "Focus": "*Systems*, Full-Stack & *Applied AI*"
+      "Competitive": "LC *2020* (Knight) · CC *1711* · CF *1422* · AC *1083*"
+      "Environment": "Arch Linux · Ghostty · Zsh · Starship"
+  summary:
+    title: null
+    ring: github
+  languages:
+    title: Most used languages
+    count: 6
+    other: true
+  activity:
+    title: Activity mix
+    period: year
+  weekly:
+    title: Weekly rhythm
+  streaks:
+    title: Streaks
+  years:
+    title: Yearly activity
+    count: 7
+  projects:
+    title: Active projects
+    count: 6
+    period: year
+  repos:
+    title: Top repos
+    count: 6
+  contributions:
+    title: Notable contributions
+    count: 6
+    open: true
